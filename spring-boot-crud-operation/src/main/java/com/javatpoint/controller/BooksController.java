@@ -21,6 +21,7 @@ BooksService booksService;
 @GetMapping("/book")
 private List<Books> getAllBooks() 
 {
+	System.out.println("Testing Poll SCM");
 return booksService.getAllBooks();
 }
 //creating a get mapping that retrieves the detail of a specific book
